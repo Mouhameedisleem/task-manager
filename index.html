@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>task manager</title>
+</head>
+<body>
+    <div class="app">
+         <div class="header">
+            <h2>Task Manager</h2>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                🌙
+            </button>
+         </div>
+    <div class="form">
+  <input type="text" id="task" placeholder="write your task here">
+  <button id="addBtn">Add</button>
+</div>
+    <ul id="list">
+        <li>
+        <span>Learn JS</span>
+        <button class="delete" >X</button>
+        </li>
+    </ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
